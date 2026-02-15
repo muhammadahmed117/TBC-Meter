@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "flutter build apk",
+			"type": "shell",
+			"command": "cd flutter_tbc_app_final; flutter build apk",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
